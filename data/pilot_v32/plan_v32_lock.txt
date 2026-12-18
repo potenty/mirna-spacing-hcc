@@ -1,0 +1,3 @@
+plan: data/pilot_v32/PILOT_PLAN_v3.2_2026-11-22.md
+sha256: 0e50deb72d2dfbc2d39b5aade9c0d9d79863a41cab9ee73d02cc80a5e5903977
+locked_at: 2026-11-22T23:19:17

@@ -1,0 +1,11 @@
+python: 3.13.18
+platform: Linux-6.18.44-fc-v726-x86_64-with-glibc2.39
+numpy: 2.5.3
+pandas: 3.0.5
+seed: 20261122
+permutations: 999
+alpha: 0.05
+close_nt: (13, 35)
+far_min_nt: 101
+site_bin_cap: 4
+mode: real

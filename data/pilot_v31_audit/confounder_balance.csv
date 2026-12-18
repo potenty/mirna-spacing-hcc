@@ -1,0 +1,12 @@
+feature,close_minus_far_within_gene,in_sd_units,mean_close,mean_far,perm_p_two_sided
+sites_total,0.3,0.27,3.045,2.732,0.0085
+sites_min,0.059,0.16,1.271,1.087,0.2729
+best_type_sum,-0.045,-0.05,4.968,4.704,0.7316
+context_sum,-0.008,-0.03,-0.797,-0.631,0.8121
+mtb_papers,-1.297,-0.21,7.871,7.173,0.2404
+pair_r,0.011,0.05,0.01,0.036,0.6957
+abs_pair_r,0.023,0.17,0.173,0.17,0.3328
+mean_expr,-0.088,-0.04,9.413,9.27,0.7886
+min_expr,0.072,0.03,7.339,7.37,0.8291
+product_kurtosis,0.111,0.01,11.572,12.342,0.9345
+seed_mismatch,0.245,0.19,5.329,5.172,0.2214

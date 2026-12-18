@@ -1,0 +1,77 @@
+GSE22058 replication run 2026-11-23T17:23:16  mode=REAL
+addendum: data/gse22058_replication/ADDENDUM_R1_GSE22058_2026-11-23.md  sha256=87b88458cdf6a4614218195a0b19490095c544ee99da1cf37cf2538fa8b2c97e
+
+==============================================================================
+1. CANDIDATE SET (locked TCGA set restricted to GSE22058), PLACEBOS, FAKE PAIRS, SPACING
+==============================================================================
+  tcga_triplets: 2779
+  measurable_in_gse: 2623
+  excl_r_gse: 22
+  triplets: 2601
+  pairs: 1563
+  genes: 287
+  mirnas: 92
+  universe: 112
+  close = 143; far = 2055; SPw_st cells = 32 on 27 genes using 117 close triplets
+  leave-one-gene-out genes present: ['PTEN', 'BCL2L11', 'SOCS1', 'TET2']
+  tumours: 96; batches {'S2': 21, 'S3': 38, 'S4': 28, 'S5': 9}
+
+==============================================================================
+2. OBSERVED STATISTICS
+==============================================================================
+  D3 = -0.0017
+  SPw_st = -2.0572
+  D3_gene_weighted = -0.0374
+  SPw = -0.2148
+  SP = -0.2619
+
+==============================================================================
+3. WITHIN-BATCH PERMUTATION NULL (999 permutations)
+==============================================================================
+  100/999
+  200/999
+  300/999
+  400/999
+  500/999
+  600/999
+  700/999
+  800/999
+  900/999
+  SPw_st: observed -2.0572; null mean -0.0039, SD 1.0976; z = -1.87; one-sided p = 0.0280
+  D3: observed -0.0017; null mean 0.0001, SD 0.0498; z = -0.04; one-sided p = 0.4910
+
+==============================================================================
+4. FAMILY 2: PRE-SPECIFIED CANDIDATE CHECKS (Bonferroni within family: one-sided p <= 0.0167)
+==============================================================================
+  TET2 / hsa-miR-26a-5p + hsa-miR-125b-5p: DiD -0.242; one-sided p 0.4330 -> same direction, not significant
+  GRHL1 / hsa-miR-100-5p + hsa-miR-125a-5p: DiD -0.305; one-sided p 0.4380 -> same direction, not significant
+  FOXP1 / hsa-miR-19a-3p + hsa-miR-34a-5p: DiD -0.275; one-sided p 0.4070 -> same direction, not significant
+
+==============================================================================
+5. COMPARISON WITH TCGA (descriptive)
+==============================================================================
+  shared triplets: 2601; Spearman correlation of DiD, TCGA vs GSE22058: 0.073 (no p-value: triplets are dependent)
+  TCGA top-15 triplets measurable here: 11; negative DiD in GSE22058: 7
+  SPw_st z: TCGA -1.75; GSE22058 -1.87; sample-size-weighted combined z -2.41 (descriptive only)
+
+==============================================================================
+6. SENSITIVITY ANALYSES (descriptive)
+==============================================================================
+  gene-weighted D3: -0.0374 (z -0.64, one-sided p 0.2670; own permutation null)
+  SPw_st without PTEN: -2.0463 (z -1.86, one-sided p 0.0270; own permutation null)
+  SPw_st without BCL2L11: -2.1087 (z -1.92, one-sided p 0.0250; own permutation null)
+  SPw_st without SOCS1: -1.8164 (z -1.65, one-sided p 0.0520; own permutation null)
+  SPw_st without TET2: -2.3727 (z -2.14, one-sided p 0.0190; own permutation null)
+  exclude batch S5 (9 tumours): D3 z 0.12; SPw_st z -1.91 [vs primary null]
+  exclude patient 74 (replicate arrays averaged): D3 z -0.05; SPw_st z -1.93 [vs primary null]
+
+==============================================================================
+SUMMARY (addendum section 4)
+==============================================================================
+  FAMILY 1 (primary)  SPw_st = -2.0572; z = -1.87; one-sided p = 0.0280 -> INDEPENDENT SUPPORT for the suggestive TCGA association (not replication of an established discovery)
+  leave-TET2-out (descriptive): SPw_st z = -2.14; one-sided p = 0.0190
+  FAMILY 2 (candidates): see section 4 above; judged at p <= 0.0167 each; not used for the primary conclusion
+  NOT A TEST  D3 = -0.0017; z = -0.04; one-sided p = 0.4910 (descriptive; no claim)
+  interpretation: addendum section 4, row 1
+
+Outputs in data/gse22058_replication/results

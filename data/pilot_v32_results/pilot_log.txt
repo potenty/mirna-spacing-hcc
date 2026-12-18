@@ -1,0 +1,104 @@
+Pilot v3.2 run 2026-11-22T23:19:21  mode=REAL
+plan: data/pilot_v32/PILOT_PLAN_v3.2_2026-11-22.md  sha256=0e50deb72d2dfbc2d39b5aade9c0d9d79863a41cab9ee73d02cc80a5e5903977
+
+==============================================================================
+1. CANDIDATE SET, PLACEBOS, FAKE PAIRS, SPACING, SITE STRATA (fixed; no outcome data used)
+==============================================================================
+  universe: 113
+  tierA_pairs: 2043
+  mirnas_with_targets: 94
+  triplets_all: 3380
+  excl_same_seed: 568
+  excl_r: 33
+  triplets: 2779
+  pairs: 1637
+  genes: 306
+  mirnas: 93
+  fake pairs per real pair: {3: 1637}
+  spacing classes: close (13-35 nt) = 155 triplets on 47 genes; far (>100 nt) = 2192; other = 432
+  SPw_st cells (gene x site-count bin with close and far triplets): 36 on 31 genes, using 127 close triplets
+  leave-one-gene-out genes: ['PTEN', 'BCL2L11', 'SOCS1']
+
+==============================================================================
+2. OBSERVED STATISTICS
+==============================================================================
+  D3 = -0.0042
+  SPw_st = -1.8647
+  D3_gene_weighted = -0.0771
+  SPw = -0.2960
+  SP = -0.3398
+  mean DiD: close -0.3305; far 0.0093 (descriptive)
+
+==============================================================================
+3. WITHIN-PLATE PERMUTATION NULL (999 permutations)
+==============================================================================
+  100/999
+  200/999
+  300/999
+  400/999
+  500/999
+  600/999
+  700/999
+  800/999
+  900/999
+  D3: observed -0.0042; null mean -0.0021, SD 0.0472; z = -0.05; one-sided p = 0.4900
+  SPw_st: observed -1.8647; null mean 0.0328, SD 1.0835; z = -1.75; one-sided p = 0.0350
+
+==============================================================================
+4. CANDIDATE RANKING (exploratory; plan section 8b)
+==============================================================================
+  triplets with BH q <= 0.10: 0 of 2779; miRNA pairs with BH q <= 0.10: 0 of 1637
+  smallest triplet p = 0.0010 (floor with 999 permutations: 0.0010)
+  top 15 triplets (by permutation p, then DiD):
+     1. HIF1A     hsa-miR-20a-5p + hsa-miR-155-5p        DiD -6.04  p 0.0010  q 0.146  other (62 nt)
+     2. BCL2L11   hsa-miR-148a-3p + hsa-miR-181a-5p      DiD -5.80  p 0.0010  q 0.146  far (3788 nt)
+     3. TET2      hsa-miR-26a-5p + hsa-miR-125b-5p       DiD -5.56  p 0.0010  q 0.146  close (31 nt)
+     4. HIF1A     hsa-miR-17-5p + hsa-miR-199a-5p        DiD -5.02  p 0.0010  q 0.146  far (927 nt)
+     5. PTEN      hsa-miR-148a-3p + hsa-miR-10a-5p       DiD -4.67  p 0.0010  q 0.146  far (2094 nt)
+     6. DICER1    hsa-miR-103a-3p + hsa-miR-130b-3p      DiD -4.30  p 0.0010  q 0.146  other (59 nt)
+     7. XIAP      hsa-miR-192-5p + hsa-miR-181a-5p       DiD -4.14  p 0.0010  q 0.146  far (4459 nt)
+     8. PTEN      hsa-miR-22-3p + hsa-miR-181a-5p        DiD -4.10  p 0.0010  q 0.146  far (1621 nt)
+     9. MAFB      hsa-miR-148a-3p + hsa-miR-155-5p       DiD -4.08  p 0.0010  q 0.146  far (990 nt)
+    10. GRHL1     hsa-miR-100-5p + hsa-miR-125a-5p       DiD -4.06  p 0.0010  q 0.146  close (16 nt)
+    11. CREB1     hsa-miR-22-3p + hsa-miR-181b-5p        DiD -3.88  p 0.0010  q 0.146  far (1557 nt)
+    12. KLF6      hsa-miR-148a-3p + hsa-miR-181a-5p      DiD -3.82  p 0.0010  q 0.146  far (319 nt)
+    13. FOXP1     hsa-miR-19a-3p + hsa-miR-34a-5p        DiD -3.77  p 0.0010  q 0.146  close (26 nt)
+    14. SOCS3     hsa-miR-19a-3p + hsa-miR-30c-5p        DiD -3.71  p 0.0010  q 0.146  far (136 nt)
+    15. CCND1     hsa-miR-16-5p + hsa-miR-17-5p          DiD -3.67  p 0.0010  q 0.146  far (947 nt)
+  top 10 miRNA pairs (mean DiD over shared tier A targets):
+     1. hsa-miR-192-5p + hsa-miR-181a-5p       1 targets  mean DiD -4.14  p 0.0010  q 0.172
+     2. hsa-miR-148a-3p + hsa-miR-181a-5p      3 targets  mean DiD -4.06  p 0.0010  q 0.172
+     3. hsa-miR-22-3p + hsa-miR-181b-5p        3 targets  mean DiD -3.92  p 0.0010  q 0.172
+     4. hsa-miR-103a-3p + hsa-miR-130b-3p      2 targets  mean DiD -3.64  p 0.0010  q 0.172
+     5. hsa-miR-21-5p + hsa-miR-10a-5p         1 targets  mean DiD -3.39  p 0.0010  q 0.172
+     6. hsa-miR-19a-3p + hsa-miR-34a-5p        2 targets  mean DiD -3.01  p 0.0010  q 0.172
+     7. hsa-miR-100-5p + hsa-miR-125a-5p       2 targets  mean DiD -2.91  p 0.0010  q 0.172
+     8. hsa-miR-155-5p + hsa-miR-29c-3p        1 targets  mean DiD -3.79  p 0.0020  q 0.172
+     9. hsa-miR-15a-5p + hsa-miR-223-3p        2 targets  mean DiD -3.62  p 0.0020  q 0.172
+    10. hsa-miR-22-3p + hsa-miR-218-5p         1 targets  mean DiD -3.57  p 0.0020  q 0.172
+
+==============================================================================
+5. PRE-SPECIFIED SENSITIVITY ANALYSES (descriptive)
+==============================================================================
+  S0 gene-weighted D3: -0.0771 (z -1.32, p 0.0930; own permutation null)
+  S6 unstudentized within-gene SPw (v3.1): -0.2960 (z -1.41, p 0.0800; own permutation null)
+  S7 pooled SP: -0.3398 (z -2.47, p 0.0060; own permutation null)
+  S4 D3 without PTEN: -0.0262 (z -0.50, p 0.3140; own permutation null)
+  S4 D3 without BCL2L11: 0.0145 (z 0.34, p 0.6550; own permutation null)
+  S4 D3 without SOCS1: -0.0037 (z -0.03, p 0.5000; own permutation null)
+  S8 SPw_st without PTEN: -1.9255 (z -1.80, p 0.0330; own permutation null)
+  S8 SPw_st without BCL2L11: -1.8896 (z -1.77, p 0.0360; own permutation null)
+  S8 SPw_st without SOCS1: -1.7885 (z -1.69, p 0.0380; own permutation null)
+  S1 plus composition scores: D3 -0.0204 (z -0.39); SPw_st -1.5987 (z -1.51) [z vs primary null]
+  S1b plus programme scores: D3 0.0008 (z 0.06); SPw_st -2.2678 (z -2.12) [z vs primary null]
+  S2 exclude QC-flagged tumours: D3 -0.0479 (z -0.97); SPw_st -2.5528 (z -2.39) [z vs primary null]
+  S5 plus source site: D3 -0.0129 (z -0.23); SPw_st -1.8321 (z -1.72) [z vs primary null]
+
+==============================================================================
+SUMMARY (Holm across H1 and H2; reject where adjusted p <= 0.05)
+==============================================================================
+  H1  D3     = -0.0042; z = -0.05; one-sided p = 0.4900; Holm-adjusted p = 0.4900 -> not rejected
+  H2  SPw_st = -1.8647; z = -1.75; one-sided p = 0.0350; Holm-adjusted p = 0.0700 -> not rejected
+  interpretation: plan section 7, row 4
+
+Outputs in data/pilot_v32_results

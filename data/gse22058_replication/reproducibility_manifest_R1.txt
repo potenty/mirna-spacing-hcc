@@ -1,0 +1,23 @@
+Reproducibility manifest for addendum R1, written 2026-11-23T17:23:12 (before locking)
+  data/gse22058_replication/ADDENDUM_R1_GSE22058_2026-11-23.md  sha256 87b88458cdf6a4614218195a0b19490095c544ee99da1cf37cf2538fa8b2c97e
+  replicate_gse22058.py  sha256 85b17e843a795b2fe3ac7268da88ee4db2c793a70493f605bb3e1efbe0e66f41
+  gse22058_engine.py  sha256 98917c22eed3cbc8dfcb85c0920bdb2e5f0ccab23e4f57fc19add2df36f3ee85
+  gse22058_prepare.py  sha256 8802aad71a8c76fdbbd9df3028d59eafc95857c64286a03fef0f979786aa4d26
+  lock_addendum_gse22058.py  sha256 27e6a32709a7a4945f384b6291b127ad9b4a1d0977512f73d1cca8d535070db9
+  pilot_v32_engine.py  sha256 eba7973a1b9580e4447226aa015602a9f0b42b6065172def031c4822390f6f52
+  pilot_v31_engine.py  sha256 9237e94608506a33c3b204eb10e5e1b63e214fdf8412e21a85bf2741879bcf77
+  pilot_v3_engine.py  sha256 a80e74aef5480c42210524207fd0eb76c9ca8f67b6884d909c3ca4c886963dbe
+  pilot_v2_engine.py  sha256 3c225b0f67e9cd7cdda3874ca9267dbc117e749903b155a4adbe2f911e3132bc
+  data/gse22058_replication/prepared/gse_mirna_tumor.parquet  sha256 f0d82414f95b5191a26d17e0a7413825d848fa3bbeb5f623f24a150e23666cde
+  data/gse22058_replication/prepared/gse_mrna_tumor.parquet  sha256 9a7ab3e46dee7e60da403917174a7f2158daab9e9368a1d2dcc92c819aa3b42e
+  data/gse22058_replication/prepared/gse_samples.csv  sha256 9796a2b50ee995f406ed68653625c9dc8333480ace02a69112c297c17a2072c1
+  data/geo/GPL10457_annotation.tsv  sha256 ba060eca7997312f3acb9f5bc671a8346740cac6830622697a76592f7be7b4c5
+  data/geo/GSE22058-GPL10457_series_matrix.txt.gz  sha256 2bc966cfa951504853469300ae66e56c88ca51d11d3be2e44055539212209b8d
+  data/geo/GSE22058-GPL6793_series_matrix.txt.gz  sha256 d20d0ef35bec23ea5ddf7366b822c4a5d0186617b7718568d76d2a14d6ffb49b
+  data/geo/GSE22058_matched_samples.csv  sha256 0a0878f76b8f425ab13ff80e3f1de18c0402228a06549f804c013cc83efe3324
+  data/gse22058_replication/entrez_lookup_ncbi.tsv  sha256 626f67b3df0af6bd7680494cd3fa20386b6aa764d9a7416f4b0a6577bcd2d12a
+  data/targets/targetscan_sites.parquet  sha256 3357e28542a7bcac83f980f186f0eadfb0ad673718f885c092f4748879ba7924
+  data/targets/target_evidence.parquet  sha256 c10c1a399c3c63c3046a2ed082255da5c74a7a8360e3996183478b786e3c0a97
+seeds: placebos 20261029; fake pairs 20261031; permutations 20261123
+permutations: 999
+software: python 3.13.18; numpy 2.5.3; pandas 3.0.5; scipy 1.18.1; Linux-6.18.44-fc-v819-x86_64-with-glibc2.39

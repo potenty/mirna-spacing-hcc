@@ -1,0 +1,4 @@
+a Sp10_0.05: 30 datasets (834s)
+a Sp25_0.05: 30 datasets (1668s)
+a Sp10_0.10: 30 datasets (2498s)
+a Genes3: 30 datasets (3333s)

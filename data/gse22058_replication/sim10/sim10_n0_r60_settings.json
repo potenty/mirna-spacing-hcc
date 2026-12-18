@@ -1,0 +1,11 @@
+{
+  "seed": 20261123,
+  "B": 39,
+  "N": 30,
+  "scenarios": [
+    "N0"
+  ],
+  "n_tumours": 96,
+  "triplets": 2601,
+  "close": 143
+}

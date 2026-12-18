@@ -1,0 +1,42 @@
+PASS  plan path used by run and lock scripts                                          data/pilot_v32/PILOT_PLAN_v3.2_2026-11-22.md
+PASS  999 permutations                                                                
+PASS  permutation seed 20261122                                                       
+PASS  placebo seed 20261029 / fake-pair seed 20261031                                 
+PASS  alpha 0.05                                                                      
+PASS  close 13-35 nt, far > 100 nt                                                    
+PASS  site-count bins 2 / 3 / >=4                                                     
+PASS  leave-one-gene-out genes                                                        
+PASS  source-site pooling < 5 tumours                                                 
+PASS  one-sided p uses <= (ties count against)                                        
+PASS  decisions use adjusted p <= alpha; no strict '< 0.05' rule                      
+PASS  Holm: (0.03, 0.04) -> neither; (0.01, 0.04) -> both; (0.02, 0.2) -> first only  
+PASS  plan states Holm thresholds 0.025 then 0.05                                     
+PASS  decision box removed; Holm decision recorded                                    
+PASS  programme genes match plan                                                      
+PASS  composition markers in plan (CD68 noted as absent)                              
+PASS  367 tumours, 13 QC-flagged                                                      367 / 13
+PASS  CD68 and BIRC5 absent from data (as plan says)                                  
+PASS  triplets = 2,779                                                                2779
+PASS  pairs = 1,637                                                                   1637
+PASS  genes = 306                                                                     306
+PASS  miRNAs = 93                                                                     93
+PASS  close = 155                                                                     155
+PASS  close genes = 47                                                                47
+PASS  far = 2,192                                                                     2192
+PASS  other = 432                                                                     432
+PASS  cells = 36                                                                      36
+PASS  cell genes = 31                                                                 31
+PASS  close used = 127                                                                127
+PASS  111,546 sites, 501 non-conserved                                                
+PASS  sensitivity labels in plan and script                                           
+PASS  output files named in plan are written by script                                
+PASS  real run refuses without lock / after change / to overwrite                     
+PASS  limitation / power figure kept: 38% [27–49%]                                    
+PASS  limitation / power figure kept: 13% [5–30%]                                     
+PASS  limitation / power figure kept: 1.18                                            
+PASS  limitation / power figure kept: 77% [59–88]                                     
+PASS  limitation / power figure kept: 17% / 33% / 60%                                 
+PASS  limitation / power figure kept: 3.8%                                            
+PASS  limitation / power figure kept: 26/480 = 5.4%                                   
+
+40/40 checks passed

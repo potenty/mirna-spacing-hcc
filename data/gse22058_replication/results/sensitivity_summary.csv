@@ -1,0 +1,8 @@
+analysis,statistic,z,p_own_null,D3_z_vs_primary_null,SPw_st_z_vs_primary_null
+gene-weighted D3,-0.03735935439583563,-0.6438209319772168,0.267,,
+SPw_st without PTEN,-2.0463422118713024,-1.8572260424541747,0.027,,
+SPw_st without BCL2L11,-2.108719632845515,-1.9157626307798574,0.025,,
+SPw_st without SOCS1,-1.81638558053869,-1.6495608576080245,0.052,,
+SPw_st without TET2,-2.3727236170178183,-2.144789118579763,0.019,,
+exclude batch S5 (9 tumours),,,,0.11568228445180452,-1.912104374764991
+exclude patient 74 (replicate arrays averaged),,,,-0.05414253968491802,-1.925285962890342

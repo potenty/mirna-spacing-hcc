@@ -1,0 +1,13 @@
+{
+  "seed": 20261123,
+  "B": 39,
+  "N": 30,
+  "scenarios": [
+    "Sp25_0.10",
+    "Sp25_0.15",
+    "Strong"
+  ],
+  "n_tumours": 96,
+  "triplets": 2601,
+  "close": 143
+}

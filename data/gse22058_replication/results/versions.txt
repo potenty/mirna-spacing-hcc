@@ -1,0 +1,7 @@
+python: 3.13.18
+platform: Linux-6.18.44-fc-v819-x86_64-with-glibc2.39
+numpy: 2.5.3
+pandas: 3.0.5
+seed: 20261123
+permutations: 999
+mode: real

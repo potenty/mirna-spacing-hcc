@@ -1,0 +1,7 @@
+POST HOC, DESCRIPTIVE ONLY
+SPw_st: -1.865; z vs primary null -1.75
+SPw_st without TET2: -1.199; z vs primary null -1.14
+SPw_st without FOXP1: -1.541; z vs primary null -1.45
+SPw_st without FOXO3: -1.514; z vs primary null -1.43
+per-triplet p <= 0.05 (cooperative tail): 9.2%; p >= 0.95 (opposite tail): 8.7%; 5% each expected if independent and null
+close triplets p <= 0.05: 12.3%; far: 9.1%

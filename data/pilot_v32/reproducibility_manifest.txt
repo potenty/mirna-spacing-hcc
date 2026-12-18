@@ -1,0 +1,30 @@
+Reproducibility manifest for pilot v3.2, written 2026-11-22T23:19:13
+plan: data/pilot_v32/PILOT_PLAN_v3.2_2026-11-22.md  sha256 0e50deb72d2dfbc2d39b5aade9c0d9d79863a41cab9ee73d02cc80a5e5903977
+
+code:
+  pilot_v2_engine.py  sha256 3c225b0f67e9cd7cdda3874ca9267dbc117e749903b155a4adbe2f911e3132bc
+  pilot_v3_engine.py  sha256 a80e74aef5480c42210524207fd0eb76c9ca8f67b6884d909c3ca4c886963dbe
+  pilot_v31_engine.py  sha256 9237e94608506a33c3b204eb10e5e1b63e214fdf8412e21a85bf2741879bcf77
+  pilot_v32_engine.py  sha256 eba7973a1b9580e4447226aa015602a9f0b42b6065172def031c4822390f6f52
+  pilot_interaction_v32.py  sha256 8106cc81ba87bd4be14e816af75a18037126920cd83da439ef8a463f50b50dab
+  lock_plan_v32.py  sha256 1aca5a7f7196386fa08c429c198c9a14962dc0e698857350699cb9baa3d057a1
+
+inputs:
+  data/qc_plate_audit/sample_metadata.csv  sha256 de9fdaca9fc6bd05bbd394e6ac353d24813c0c37734eb8d751db1875dcd11d25  (50,755 bytes)
+  data/normalized/tcga_mirna_log2tmmcpm.parquet  sha256 abdaba4c6aa8cd88041f1909207e19fed7025e604a4e1e34c3f0c4b8dbcdeb07  (878,886 bytes)
+  data/normalized/tcga_mrna_log2tmmcpm.parquet  sha256 971ca191d28a2d80dd8444392484397119bcdee94e241b71e1ed7944cd82ea99  (16,172,216 bytes)
+  data/normalized/tcga_mirna_features.csv  sha256 658c2ab2c02be84c009bfec054e235cdf8d0a62232a13a9c8209ef826ff4a489  (200,072 bytes)
+  data/normalized/tcga_mrna_features.csv  sha256 3d87abde7cff47b4506b34b3134d225028e145e287699a82651b27f93914b466  (4,149,002 bytes)
+  data/mapping/probe_eligibility.csv  sha256 7915be19cacdd066c4565474d812034930ee45dec30fbc13e0cb5dc5ad69ca93  (29,492 bytes)
+  data/mapping/mature.fa  sha256 52d69eeb3c23c5ed0f66c8c9f24e1ad2cd94cc34e72e4fc376c0dd438d2779ff  (6,127,225 bytes)
+  data/targets/target_evidence.parquet  sha256 c10c1a399c3c63c3046a2ed082255da5c74a7a8360e3996183478b786e3c0a97  (3,404,488 bytes)
+  data/targets/mirtarbase_human.csv  sha256 601377b754a46ad6c3ede72e59aa5ed6ee0753a5d2c759a06cbd36f6b4c5ceb6  (121,785,972 bytes)
+  data/targets/targetscan_sites.parquet  sha256 3357e28542a7bcac83f980f186f0eadfb0ad673718f885c092f4748879ba7924  (1,286,636 bytes)
+
+seeds: placebos 20261029; fake pairs 20261031; permutations 20261122; synthetic modes plate shuffle 7, planting 8
+permutations: 999; alpha 0.05 (Holm across D3 and SPw_st)
+
+software: python 3.13.18; numpy 2.5.3; pandas 3.0.5; scipy 1.18.1; Linux-6.18.44-fc-v726-x86_64-with-glibc2.39
+
+check: rerunning --simulate null with the final script reproduced data/pilot_v32_results_SIMULATED_null exactly
+       (data/pilot_v32_checks/reproducibility_rerun_null/); plan-vs-code check 40/40 (data/pilot_v32_checks/plan_vs_code_check.txt)

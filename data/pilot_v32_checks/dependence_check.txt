@@ -1,0 +1,28 @@
+N0, 100 independent datasets, 31 genes
+true SD of the SPw_st numerator across datasets: 0.2637
+mean SE_within (audit formula):                  0.2212  -> true/formula = 1.18
+mean SE_between (gene-level):                    0.2315  -> true/formula = 1.12
+share of numerator variance from gene variances (diagonal): 0.80; from cross-gene covariance: 0.20
+mean cross-gene correlation of gene contrasts: +0.007
+per-gene ratio (true variance of gene contrast / formula variance): median 1.17, range 0.69-2.60
+largest genes: BCL2L11 (27 close) 1.95; PTEN (19 close) 1.03; SOCS1 (16 close) 2.6; DICER1 (10 close) 1.54; WEE1 (8 close) 1.6
+
+N0 spread of t_within across datasets: 1.17 (1.00 would mean the formula SE is right)
+N0 spread of t_between across datasets: 1.19
+
+               t_within mean shift (N0 SD)  t_within spread vs N0  t_between mean shift (N0 SD)  t_between spread vs N0
+scenario                                                                                                               
+N0                                    0.00                   1.00                          0.00                    1.00
+CoopUni                               0.04                   0.99                          0.03                    0.87
+Rep                                  -0.05                   0.91                         -0.05                    0.83
+Sat                                   0.22                   0.94                          0.22                    0.93
+CoopSites                            -0.14                   0.85                         -0.11                    0.78
+CoopUniStrong                        -0.15                   0.90                         -0.13                    0.85
+ProgNegClose                         -0.31                   0.84                         -0.30                    0.80
+JointThrSites                        -0.01                   0.82                          0.00                    0.76
+ProgNeg                              -0.08                   0.92                         -0.06                    0.88
+RepSites                             -0.10                   0.97                         -0.12                    0.94
+CoopClose2                           -3.89                   0.72                         -3.34                    0.89
+CoopClose3                           -4.79                   0.64                         -4.00                    0.75
+CoopCloseWeak                        -3.37                   0.75                         -2.99                    0.87
+Thr                                  -0.17                   0.86                         -0.16                    0.80

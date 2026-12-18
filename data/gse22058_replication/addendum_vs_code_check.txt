@@ -1,0 +1,26 @@
+PASS  addendum path in run and lock scripts                             
+PASS  999 permutations, seed 20261123                                   
+PASS  placebo/fake seeds 20261029/20261031                              
+PASS  primary alpha 0.05, candidate alpha 0.0167                        
+PASS  candidates match addendum                                         
+PASS  one-sided p counts ties against                                   
+PASS  decision rows: p<=0.05 -> 1; z<0 -> 2; else 3                     
+PASS  refuses without lock / after change / to overwrite                
+PASS  96 tumours                                                        
+PASS  batches S2 21, S3 38, S4 28, S5 9                                 
+PASS  185 mature miRNAs                                                 
+PASS  9,531 genes                                                       
+PASS  2,623 measurable, 22 excluded, 2,601 triplets                     
+PASS  1,563 pairs, 287 genes, 92 miRNAs                                 
+PASS  close 143, far 2,055                                              
+PASS  32 cells, 27 genes, 117 close                                     
+PASS  leave-TET2-out in code and addendum                               
+PASS  multiplicity families stated; candidate family Bonferroni 0.05/3  
+PASS  positive result worded as independent support, not replication    
+PASS  D3 labelled descriptive in output                                 
+PASS  power / caveat figure kept: 10–17%                                
+PASS  power / caveat figure kept: 93% [79–98]                           
+PASS  power / caveat figure kept: 9/90 = 10% [5–18]                     
+PASS  power / caveat figure kept: 5/90 = 6% [2–12]                      
+
+24/24 checks passed

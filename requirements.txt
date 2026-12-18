@@ -1,0 +1,7 @@
+# Versions used for the locked analyses (see data/*/reproducibility_manifest*.txt)
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+pyarrow          # parquet input files
+matplotlib       # figures/make_figures.py
+requests         # prep/ download scripts only

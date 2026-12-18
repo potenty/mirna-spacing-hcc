@@ -1,0 +1,25 @@
+{
+  "seed": 20261122,
+  "B": 39,
+  "datasets_per_scenario": 30,
+  "scenarios": {
+    "Sp25_0.10": [
+      0.25,
+      0.1
+    ],
+    "Sp10_0.15": [
+      0.1,
+      0.15
+    ],
+    "Sp25_0.15": [
+      0.25,
+      0.15
+    ],
+    "Mixed": [
+      0.25,
+      0.1
+    ]
+  },
+  "background": "linear repression 0.20 SD per validated miRNA",
+  "n_close": 155
+}

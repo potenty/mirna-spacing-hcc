@@ -1,0 +1,4 @@
+gene,pair,measurable,did,perm_p,decision
+TET2,hsa-miR-26a-5p + hsa-miR-125b-5p,True,-0.2421712837488489,0.433,"same direction, not significant"
+GRHL1,hsa-miR-100-5p + hsa-miR-125a-5p,True,-0.30532099124236006,0.438,"same direction, not significant"
+FOXP1,hsa-miR-19a-3p + hsa-miR-34a-5p,True,-0.275317182999854,0.407,"same direction, not significant"
